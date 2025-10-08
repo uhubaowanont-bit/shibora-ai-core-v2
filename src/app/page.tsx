@@ -1,103 +1,154 @@
-import Image from "next/image";
-
+// src/app/page.tsx
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+    <main className="min-h-screen bg-slate-950 text-slate-100">
+      {/* Header */}
+      <header className="border-b border-white/10">
+        <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
+          <h1 className="text-lg font-semibold tracking-wide">
+            SHIBORA <span className="text-cyan-400">AI Core</span>
+          </h1>
+          <nav className="hidden sm:flex gap-6 text-sm text-slate-300">
+            <a href="#presale" className="hover:text-white">Presale</a>
+            <a href="#token" className="hover:text-white">Tokenomics</a>
+            <a href="#roadmap" className="hover:text-white">Roadmap</a>
+          </nav>
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#connect"
+            className="rounded-xl px-4 py-2 bg-cyan-500/20 ring-1 ring-cyan-400 hover:bg-cyan-500/30 transition"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+            Connect Wallet
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </header>
+
+      {/* Hero */}
+      <section className="relative">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(56,189,248,0.15),transparent_60%)]" />
+        <div className="mx-auto max-w-5xl px-6 py-20 text-center">
+          <p className="text-cyan-400/80 text-sm tracking-widest">NEXT.JS + TAILWIND</p>
+          <h2 className="mt-3 text-4xl md:text-6xl font-bold tracking-tight">
+            Build the <span className="text-cyan-400">SHIBORA</span> AI ecosystem
+          </h2>
+          <p className="mt-5 text-slate-300 max-w-2xl mx-auto">
+            Landing & Presale starter page. Replace copy, hook up your wallet,
+            and ship to production with Vercel.
+          </p>
+          <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="#presale"
+              className="rounded-xl px-6 py-3 bg-cyan-500 text-slate-950 font-semibold hover:opacity-90 transition"
+            >
+              Join Presale
+            </a>
+            <a
+              href="#token"
+              className="rounded-xl px-6 py-3 bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"
+            >
+              View Tokenomics
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Presale */}
+      <section id="presale" className="mx-auto max-w-6xl px-6 py-14">
+        <div className="grid gap-6 md:grid-cols-3">
+          <div className="col-span-2 rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <h3 className="text-xl font-semibold">Presale</h3>
+            <p className="mt-2 text-slate-300 text-sm">
+              Replace this with your smart-contract interaction. This is a stub UI.
+            </p>
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl bg-white/[0.03] p-4 ring-1 ring-white/10">
+                <p className="text-sm text-slate-300">Price</p>
+                <p className="text-2xl font-bold">0.001 ETH / SHIBORA</p>
+              </div>
+              <div className="rounded-xl bg-white/[0.03] p-4 ring-1 ring-white/10">
+                <p className="text-sm text-slate-300">Sold</p>
+                <p className="text-2xl font-bold">0 / 1,000,000</p>
+              </div>
+            </div>
+
+            <form className="mt-6 flex flex-col sm:flex-row gap-3">
+              <input
+                type="number"
+                placeholder="Amount"
+                className="w-full rounded-xl bg-white/[0.03] px-4 py-3 ring-1 ring-white/10 outline-none focus:ring-cyan-400/60"
+              />
+              <button
+                type="button"
+                className="rounded-xl px-6 py-3 bg-cyan-500 text-slate-950 font-semibold hover:opacity-90 transition"
+              >
+                Buy (stub)
+              </button>
+            </form>
+
+            <p className="mt-3 text-xs text-slate-400">
+              * Connect wallet & write contract logic later.
+            </p>
+          </div>
+
+          <div id="connect" className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <h4 className="font-semibold">Wallet</h4>
+            <p className="mt-2 text-slate-300 text-sm">
+              Placeholder for your connect wallet button.
+            </p>
+            <button className="mt-4 w-full rounded-xl px-4 py-3 bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition">
+              Connect Wallet (stub)
+            </button>
+            <div className="mt-6 text-sm text-slate-300 space-y-1">
+              <p>Network: Ethereum</p>
+              <p>Address: —</p>
+              <p>Balance: —</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Tokenomics */}
+      <section id="token" className="mx-auto max-w-6xl px-6 pb-14">
+        <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+          <h3 className="text-xl font-semibold">Tokenomics</h3>
+          <div className="mt-4 grid gap-4 sm:grid-cols-3">
+            <div className="rounded-xl bg-white/[0.03] p-4 ring-1 ring-white/10">
+              <p className="text-sm text-slate-300">Total Supply</p>
+              <p className="text-2xl font-bold">1,000,000,000</p>
+            </div>
+            <div className="rounded-xl bg-white/[0.03] p-4 ring-1 ring-white/10">
+              <p className="text-sm text-slate-300">Presale</p>
+              <p className="text-2xl font-bold">25%</p>
+            </div>
+            <div className="rounded-xl bg-white/[0.03] p-4 ring-1 ring-white/10">
+              <p className="text-sm text-slate-300">Liquidity</p>
+              <p className="text-2xl font-bold">20%</p>
+            </div>
+          </div>
+          <p className="mt-4 text-sm text-slate-300">
+            Edit the numbers above to match your token plan.
+          </p>
+        </div>
+      </section>
+
+      {/* Roadmap */}
+      <section id="roadmap" className="mx-auto max-w-6xl px-6 pb-20">
+        <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+          <h3 className="text-xl font-semibold">Roadmap</h3>
+          <ol className="mt-4 space-y-3 text-slate-300 text-sm list-decimal list-inside">
+            <li>Website & Presale launch</li>
+            <li>Token listing & liquidity</li>
+            <li>AI Core features rollout</li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-white/10">
+        <div className="mx-auto max-w-6xl px-6 py-8 text-center text-sm text-slate-400">
+          © {new Date().getFullYear()} SHIBORA AI Core. All rights reserved.
+        </div>
       </footer>
-    </div>
+    </main>
   );
 }
